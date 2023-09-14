@@ -1,6 +1,6 @@
 ## Example Mod
 
-I've written a quick example mod that shows the basics of how to use the mod. Check it out [here](https://github.com/MoSadie/smm-example-mod)! Or if you want a real-world use of the mod, check out [Island Menu](https://github.com/MoSadie/Island-Menu)!
+I've written a quick example mod that shows the basics of how to use the mod. Check it out [here](https://github.com/MoSadie/smm-example-mod)! Or if you want a real-world use of the mod, check out [Island Menu](https://github.com/MoSadie/Island-Menu/tree/ssm-lib-conversion)!
 
 ## Adding to an existing mod
 
