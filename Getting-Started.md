@@ -16,7 +16,7 @@ dependencies {
 }
 ```
 
-## Step 1: Creating a Theme
+### Step 1: Creating a Theme
 
 A theme is an instance of the MenuTheme interface, which has a few methods that need to be overridden:
 
@@ -28,7 +28,7 @@ A theme is an instance of the MenuTheme interface, which has a few methods that 
 - `rollOdds()` returns true if the theme should be selected, false otherwise. It is up to your code to determine if the theme wants to be selected.
 - `getPriority()` indicates the priority of the theme, larger number = higher priority. The highest priority theme that returns true for rollOdds will be the final selected theme.
 
-### RollOdds Utilities
+#### RollOdds Utilities
 
 To give some turn-key utilities, there are some pre-programmed methods available in [the Util class](https://github.com/MoSadie/ServerMainMenu-Lib/blob/main/src/main/java/com/mosadie/servermainmenu/api/Util.java), they are:
 
@@ -44,7 +44,7 @@ In your main client class, you'll need to register the themes with the custom th
 
 `Registry.register(ServerMainMenuLibClient.registry, new Identifier("your-mod-id", "theme-id"), themeObj);`
 
-## Step 3: Adding Panorama Pictures
+### Step 3: Adding Panorama Pictures
 
 In your mod's asset folder, you'll need to add 6 png pictures, one for each direction of the panorama!
 
