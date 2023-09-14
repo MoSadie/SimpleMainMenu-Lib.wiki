@@ -38,7 +38,7 @@ To give some turn-key utilities, there are some pre-programmed methods available
 Of course you are free to put whatever logic you want in the `rollOdds` method, these are just some easy tools that return values can be used directly.
 (ex you can just do `return rollOddsFlipCoin();` if you want)
 
-## Step 2: Registering the Theme(s)
+### Step 2: Registering the Theme(s)
 
 In your main client class, you'll need to register the themes with the custom theme registry. Say you have an instance of your theme saved as the variable `themeObj`, you can register it in the `onInitializeClient()` method like this:
 
