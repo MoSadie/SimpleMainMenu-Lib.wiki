@@ -6,13 +6,13 @@ I've written a quick example mod that shows the basics of how to use the mod. Ch
 
 ### Step 0: Adding the Modrinth Maven Repository
 
-If you haven't already, add the Modrinth Maven Repository following their instructions [here](https://docs.modrinth.com/maven)
+If you haven't already, add the Modrinth Maven Repository following their instructions [here](https://support.modrinth.com/en/articles/8801191-modrinth-maven)
 
 Then use this to add the dependency on ServerMainMenu-Lib:
 
 ```
 dependencies {
-    modApi "maven.modrinth:smm-lib:1.0.0"
+    modApi "maven.modrinth:smm-lib:2.0.3"
 }
 ```
 
