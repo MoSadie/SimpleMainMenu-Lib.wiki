@@ -22,7 +22,7 @@ A theme is an instance of the MenuTheme interface, which has a few methods that 
 
 - `getId()` returns an unique (to your mod) identifier for your mod
 - `getPanorama()` returns an Identifier that points to the panorama pictures. (See [the example mod](https://github.com/MoSadie/smm-example-mod/blob/412d00d9893238ab99efa908b1088a5b1ce7e1a1/src/main/java/com/example/smmlibexample/client/theme/NormalTheme.java#L17-L19) for a good example)
-- `getSplashText()` returns the splash text. Use SplashText.Builder to create the returned object!
+- `getSplashText()` returns the splash text. Use `SplashText.builder()` to create the returned object!
 - `getQuickJoinButtonComponent()` returns a Text object that is shown on the button, I recommend using `Text.translatable` or `Text.literal`
 - `onQuickJoinClicked()` is ran whenever the Quick Join button is clicked, if you're looking for easy pre-made features check out the Util class for a few server and world options!
 - `rollOdds()` returns true if the theme should be selected, false otherwise. It is up to your code to determine if the theme wants to be selected.
