@@ -1,4 +1,4 @@
-Welcome to the ServerMainMenu-Lib wiki!
+Welcome to the SimpleMainMenu-Lib wiki!
 
 This Wiki is currently a WIP, and I will be adding more information over time!
 
